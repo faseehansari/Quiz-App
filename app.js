@@ -1,11 +1,12 @@
-console.log('Hello');
+console.log('Hello! World');
 
 const correctAnswer =["a","a","b","a","a",]
 const form = document.querySelector(".form")
-const result =document.querySelector(".presentage")
+const result =document.querySelector(".percentage")
 const btn = document.querySelector(".btn")
-const retry =document.querySelector(".retry")
-// console.log(form);
+const card =document.querySelector(".result")
+const retry =document.querySelector(".retry-btn")
+// console.log(result);
 
 form.addEventListener("submit",function(e) {
     e.preventDefault()
@@ -43,11 +44,18 @@ form.addEventListener("submit",function(e) {
         alert("Please select at least one option")
           location.reload();
     }
+    card.classList.remove("hide")
+    card.classList.add("show")
     scrollTo(0,0)
+    
 }
 )
 
-
+retry.addEventListener('click',() =>{
+    location.reload();
+    scrollTo(0,0)
+} 
+)
 
 
 

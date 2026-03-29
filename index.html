@@ -1,166 +1,171 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="main">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <title>Document</title>
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>Quiz</h1>
-            <p class="para">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eius, dolorem.</p>
-        </header>
-        <main>
-            <div class="result">
-                <p class="p-result">You got <span class="presentage">0%</span></p>
-            </div>
-        </main>
-    
-        <form class="form">
-            <div class="ques-1 questions">
-                <div class="mcqs">
-                    <div class="num">1</div>
-                    <p>Capital of Pakistan</p>
-                </div>
-                <div class="box-parent">
-                    <div class="box">
-                        <label class="option">
-                            <input type="radio" name="q1" value="a" class="form-checked">
-                            Islamabad
-                        </label>
-                        <label class="option">
-                            <input type="radio" name="q1" value="b" class="form-checked">
-                            Karachi
-                        </label>
+    <div class="result-overlay" id="resultOverlay"></div>
+        <div class="container">
+            <header>
+                <h1>Quiz</h1>
+                <p class="para">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eius, dolorem.</p>
+            </header>
+            <main>
+                <div class="result hide">
+        <div class="result-icon">🏆</div>
+        <h2>Quiz Finished!</h2>
+        <p class="p-result">Your Score: <span class="percentage">0%</span></p>
+        <button class="retry-btn">Try Again</button>
+    </div>
+            </main>
+        
+            <form class="form">
+                <div class="ques-1 questions">
+                    <div class="mcqs">
+                        <div class="num">1</div>
+                        <p>Capital of Pakistan</p>
+                    </div>
+                    <div class="box-parent">
+                        <div class="box">
+                            <label class="option">
+                                <input type="radio" name="q1" value="a" class="form-checked">
+                                Islamabad
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q1" value="b" class="form-checked">
+                                Karachi
+                            </label>
+                        </div>
+            
+                        <div class="box">
+                            <label class="option">
+                                <input type="radio" name="q1" value="c" class="form-checked">
+                                Punjab
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="q1" value="d" class="form-checked">
+                                Lahore
+                            </label>
+                        </div>
                     </div>
         
-                    <div class="box">
-                        <label class="option">
-                            <input type="radio" name="q1" value="c" class="form-checked">
-                            Punjab
-                        </label>
-                        <label class="option">
-                            <input type="radio" name="q1" value="d" class="form-checked">
-                            Lahore
-                        </label>
-                    </div>
                 </div>
-    
+                <!-- //---------------------- -->
+                 <div class="ques-2 questions">
+        <div class="mcqs">
+            <div class="num">2</div>
+            <p>Largest city of Pakistan</p>
+        </div>
+        <div class="box-parent">
+            <div class="box">
+                <label class="option">
+                    <input type="radio" name="q2" value="a"> Karachi
+                </label>
+                <label class="option">
+                    <input type="radio" name="q2" value="b"> Lahore
+                </label>
             </div>
-            <!-- //---------------------- -->
-             <div class="ques-2 questions">
-    <div class="mcqs">
-        <div class="num">2</div>
-        <p>Largest city of Pakistan</p>
-    </div>
-    <div class="box-parent">
-        <div class="box">
-            <label class="option">
-                <input type="radio" name="q2" value="a"> Karachi
-            </label>
-            <label class="option">
-                <input type="radio" name="q2" value="b"> Lahore
-            </label>
-        </div>
-
-        <div class="box">
-            <label class="option">
-                <input type="radio" name="q2" value="c"> Islamabad
-            </label>
-            <label class="option">
-                <input type="radio" name="q2" value="d"> Quetta
-            </label>
-        </div>
-    </div>
-</div>
-<!-- //---------------------- -->
- <div class="ques-3 questions">
-    <div class="mcqs">
-        <div class="num">3</div>
-        <p>National language of Pakistan</p>
-    </div>
-    <div class="box-parent">
-        <div class="box">
-            <label class="option">
-                <input type="radio" name="q3" value="a"> English
-            </label>
-            <label class="option">
-                <input type="radio" name="q3" value="b"> Urdu
-            </label>
-        </div>
-
-        <div class="box">
-            <label class="option">
-                <input type="radio" name="q3" value="c"> Punjabi
-            </label>
-            <label class="option">
-                <input type="radio" name="q3" value="d"> Sindhi
-            </label>
-        </div>
-    </div>
-</div>
-<!-- //---------------------- -->
-<div class="ques-4 questions">
-    <div class="mcqs">
-        <div class="num">4</div>
-        <p>Currency of Pakistan</p>
-    </div>
-    <div class="box-parent">
-        <div class="box">
-            <label class="option">
-                <input type="radio" name="q4" value="a"> Rupee
-            </label>
-            <label class="option">
-                <input type="radio" name="q4" value="b"> Dollar
-            </label>
-        </div>
-
-        <div class="box">
-            <label class="option">
-                <input type="radio" name="q4" value="c"> Riyal
-            </label>
-            <label class="option">
-                <input type="radio" name="q4" value="d"> Euro
-            </label>
-        </div>
-    </div>
-</div>
-<!-- //---------------------- -->
- <div class="ques-5 questions">
-    <div class="mcqs">
-        <div class="num">5</div>
-        <p>Independence day of Pakistan</p>
-    </div>
-    <div class="box-parent">
-        <div class="box">
-            <label class="option">
-                <input type="radio" name="q5" value="a"> 14 August
-            </label>
-            <label class="option">
-                <input type="radio" name="q5" value="b"> 23 March
-            </label>
-        </div>
-
-        <div class="box">
-            <label class="option">
-                <input type="radio" name="q5" value="c"> 25 December
-            </label>
-            <label class="option">
-                <input type="radio" name="q5" value="d"> 1 May
-            </label>
-        </div>
-    </div>
-</div>
-<!-- //---------------------- -->
     
-    <!-- ---------------------- -->
-            <div class="btns">
-                <button class="btn  button">Sumbit</button>
+            <div class="box">
+                <label class="option">
+                    <input type="radio" name="q2" value="c"> Islamabad
+                </label>
+                <label class="option">
+                    <input type="radio" name="q2" value="d"> Quetta
+                </label>
             </div>
-        </form>
+        </div>
     </div>
+    <!-- //---------------------- -->
+     <div class="ques-3 questions">
+        <div class="mcqs">
+            <div class="num">3</div>
+            <p>National language of Pakistan</p>
+        </div>
+        <div class="box-parent">
+            <div class="box">
+                <label class="option">
+                    <input type="radio" name="q3" value="a"> English
+                </label>
+                <label class="option">
+                    <input type="radio" name="q3" value="b"> Urdu
+                </label>
+            </div>
+    
+            <div class="box">
+                <label class="option">
+                    <input type="radio" name="q3" value="c"> Punjabi
+                </label>
+                <label class="option">
+                    <input type="radio" name="q3" value="d"> Sindhi
+                </label>
+            </div>
+        </div>
+    </div>
+    <!-- //---------------------- -->
+    <div class="ques-4 questions">
+        <div class="mcqs">
+            <div class="num">4</div>
+            <p>Currency of Pakistan</p>
+        </div>
+        <div class="box-parent">
+            <div class="box">
+                <label class="option">
+                    <input type="radio" name="q4" value="a"> Rupee
+                </label>
+                <label class="option">
+                    <input type="radio" name="q4" value="b"> Dollar
+                </label>
+            </div>
+    
+            <div class="box">
+                <label class="option">
+                    <input type="radio" name="q4" value="c"> Riyal
+                </label>
+                <label class="option">
+                    <input type="radio" name="q4" value="d"> Euro
+                </label>
+            </div>
+        </div>
+    </div>
+    <!-- //---------------------- -->
+     <div class="ques-5 questions">
+        <div class="mcqs">
+            <div class="num">5</div>
+            <p>Independence day of Pakistan</p>
+        </div>
+        <div class="box-parent">
+            <div class="box">
+                <label class="option">
+                    <input type="radio" name="q5" value="a"> 14 August
+                </label>
+                <label class="option">
+                    <input type="radio" name="q5" value="b"> 23 March
+                </label>
+            </div>
+    
+            <div class="box">
+                <label class="option">
+                    <input type="radio" name="q5" value="c"> 25 December
+                </label>
+                <label class="option">
+                    <input type="radio" name="q5" value="d"> 1 May
+                </label>
+            </div>
+        </div>
+    </div>
+    <!-- //---------------------- -->
+        
+        <!-- ---------------------- -->
+                <div class="btns">
+                    <button class="btn  button">Sumbit</button>
+                </div>
+            </form>
+        </div>
 
 </body>
 <script src="./app.js"></script>
