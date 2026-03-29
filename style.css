@@ -7,16 +7,17 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    height: 100%;
     background: aliceblue;
 }
 .container{
     background: rgba(255, 255, 255, 0.918);
     border: 1px solid;
     width: 70%;
-    height: 95%;
+    min-height: 95vh;
     /* margin-top:4rem; */
     border-radius: 32px;
+    margin: 0.8rem 0;
 }
 header{
     /* border: 1px solid; */
@@ -41,8 +42,8 @@ header h1{
 }
 .questions{
     border: 1px solid rgba(45, 45, 228, 0.767);
-    border-radius: 28PX;
-    margin: 1em;
+    border-radius: 28px;
+    margin: 1.6em 1em;
     padding: 1.5em;
 }
 .mcqs{
@@ -83,7 +84,7 @@ header h1{
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-top: 4em;
+    margin: 1.5em;
     position: relative;
     bottom: 10%;
 }
@@ -114,4 +115,38 @@ header h1{
 .p-result span{
     color: blue;
     font-size: 1.9rem;
+}
+.attempted{
+    opacity: 0.5;
+}
+
+@media (max-width: 768px){
+    body{
+        background-color: #ffffff;
+    }
+    .container{
+        background: aliceblue;
+        width: 99%;
+        margin: 0.5em;
+        height: 95%;
+        border-radius: 20px;
+    }
+    .questions{
+        margin:0.9rem 0.6rem;
+        padding: 0.6rem;
+        border-radius: 15px;
+        background: rgb(255, 245, 240);
+    }
+    .mcqs{
+    margin: 0.5em;
+    }
+    .box{
+        margin: 0.4rem;
+    }
+    header h1{
+        font-size: 4rem;
+    }
+    .para{
+        font-size: 16px;
+    }
 }
